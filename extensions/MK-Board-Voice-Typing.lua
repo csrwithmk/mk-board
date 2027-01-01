@@ -1,13 +1,13 @@
--- MK Board Voice Typing, by CSR with MK
--- Moosa Khan, founder and developer
--- Sana Khan, the heart behind MK Board
+-- MK Board Voice Typing, by CSR with MK.
+-- Moosa Khan, founder and developer.
+-- Sana Khan, the heart behind MK Board.
 -- Enjoy voice typing with MK Board!
 require "import"
 import "android.net.Uri"
 import "android.os.Bundle"
 import "java.lang.System"
 
-local CURRENT_VERSION = "2.1"
+local CURRENT_VERSION = "2.3"
 local LANGUAGE = "choose"
 local MK_BOARD = "com.csrwithmk.mkboard"
 local ADDRESS = "com.csrwithmk.mkboard.voice"

@@ -1,41 +1,45 @@
 {
   "installer": {
     "name": "MK Board Extensions Installer",
-    "version": "1.1",
+    "version": "1.2",
     "file": "MK-Board-Extensions-Installer.lua",
-    "check": "3334498035"
+    "check": "612198417"
   },
   "extensions": [
     {
       "name": "Urdu MK Board Voice Typing",
-      "version": "2.2",
+      "version": "2.3",
       "file": "Urdu-MK-Board-Voice-Typing.lua",
-      "check": "710817172",
-      "news": "This is a test update. Nothing else has changed."
+      "check": "2111256095",
+      "news": "The lines at the top of the code are easier to listen to."
     },
     {
       "name": "English MK Board Voice Typing",
-      "version": "2.1",
+      "version": "2.3",
       "file": "English-MK-Board-Voice-Typing.lua",
-      "check": "233322471"
+      "check": "2510239859",
+      "news": "The lines at the top of the code are easier to listen to."
     },
     {
       "name": "Hindi MK Board Voice Typing",
-      "version": "2.1",
+      "version": "2.3",
       "file": "Hindi-MK-Board-Voice-Typing.lua",
-      "check": "2798401067"
+      "check": "719337143",
+      "news": "The lines at the top of the code are easier to listen to."
     },
     {
       "name": "Roman Urdu MK Board Voice Typing",
-      "version": "2.1",
+      "version": "2.3",
       "file": "Roman-Urdu-MK-Board-Voice-Typing.lua",
-      "check": "729954860"
+      "check": "3082173112",
+      "news": "The lines at the top of the code are easier to listen to."
     },
     {
       "name": "MK Board Voice Typing",
-      "version": "2.1",
+      "version": "2.3",
       "file": "MK-Board-Voice-Typing.lua",
-      "check": "3579131028"
+      "check": "1406219552",
+      "news": "The lines at the top of the code are easier to listen to."
     }
   ]
 }

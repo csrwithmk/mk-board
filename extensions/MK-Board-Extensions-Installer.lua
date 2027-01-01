@@ -1,6 +1,6 @@
--- MK Board Extensions Installer, by CSR with MK
--- Moosa Khan, founder and developer
--- Sana Khan, the heart behind MK Board
+-- MK Board Extensions Installer, by CSR with MK.
+-- Moosa Khan, founder and developer.
+-- Sana Khan, the heart behind MK Board.
 -- Enjoy voice typing with MK Board!
 require "import"
 import "android.net.Uri"
@@ -13,7 +13,7 @@ import "java.io.OutputStreamWriter"
 import "java.lang.System"
 import "org.json.JSONObject"
 
-local CURRENT_VERSION = "1.1"
+local CURRENT_VERSION = "1.2"
 local NAME = "MK Board Extensions Installer"
 local MK_BOARD = "com.csrwithmk.mkboard"
 local STORE_PAGE = "https://play.google.com/store/apps/details?id=" .. MK_BOARD
@@ -30,9 +30,9 @@ local SHOW_WAIT_MS = 1500
 local TALK_MS = 3000
 
 local VOICE_TYPING = [==[
--- @NAME@, by CSR with MK
--- Moosa Khan, founder and developer
--- Sana Khan, the heart behind MK Board
+-- @NAME@, by CSR with MK.
+-- Moosa Khan, founder and developer.
+-- Sana Khan, the heart behind MK Board.
 -- Enjoy voice typing with MK Board!
 require "import"
 import "android.net.Uri"
@@ -394,11 +394,11 @@ else
 end
 ]==]
 local INSIDE = {
-    { name = "Urdu MK Board Voice Typing", version = "2.2", language = "urdu" },
-    { name = "English MK Board Voice Typing", version = "2.1", language = "english" },
-    { name = "Hindi MK Board Voice Typing", version = "2.1", language = "hindi" },
-    { name = "Roman Urdu MK Board Voice Typing", version = "2.1", language = "roman_urdu" },
-    { name = "MK Board Voice Typing", version = "2.1", language = "choose" },
+    { name = "Urdu MK Board Voice Typing", version = "2.3", language = "urdu" },
+    { name = "English MK Board Voice Typing", version = "2.3", language = "english" },
+    { name = "Hindi MK Board Voice Typing", version = "2.3", language = "hindi" },
+    { name = "Roman Urdu MK Board Voice Typing", version = "2.3", language = "roman_urdu" },
+    { name = "MK Board Voice Typing", version = "2.3", language = "choose" },
 }
 
 local function say(text)
