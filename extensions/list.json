@@ -1,16 +1,17 @@
 {
   "installer": {
     "name": "MK Board Extensions Installer",
-    "version": "1.0",
+    "version": "1.1",
     "file": "MK-Board-Extensions-Installer.lua",
-    "check": "3732039409"
+    "check": "3334498035"
   },
   "extensions": [
     {
       "name": "Urdu MK Board Voice Typing",
-      "version": "2.1",
+      "version": "2.2",
       "file": "Urdu-MK-Board-Voice-Typing.lua",
-      "check": "4214437267"
+      "check": "710817172",
+      "news": "This is a test update. Nothing else has changed."
     },
     {
       "name": "English MK Board Voice Typing",

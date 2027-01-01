@@ -13,7 +13,7 @@ import "java.io.OutputStreamWriter"
 import "java.lang.System"
 import "org.json.JSONObject"
 
-local CURRENT_VERSION = "1.0"
+local CURRENT_VERSION = "1.1"
 local NAME = "MK Board Extensions Installer"
 local MK_BOARD = "com.csrwithmk.mkboard"
 local STORE_PAGE = "https://play.google.com/store/apps/details?id=" .. MK_BOARD
@@ -394,7 +394,7 @@ else
 end
 ]==]
 local INSIDE = {
-    { name = "Urdu MK Board Voice Typing", version = "2.1", language = "urdu" },
+    { name = "Urdu MK Board Voice Typing", version = "2.2", language = "urdu" },
     { name = "English MK Board Voice Typing", version = "2.1", language = "english" },
     { name = "Hindi MK Board Voice Typing", version = "2.1", language = "hindi" },
     { name = "Roman Urdu MK Board Voice Typing", version = "2.1", language = "roman_urdu" },

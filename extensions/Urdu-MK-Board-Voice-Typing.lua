@@ -7,7 +7,7 @@ import "android.net.Uri"
 import "android.os.Bundle"
 import "java.lang.System"
 
-local CURRENT_VERSION = "2.1"
+local CURRENT_VERSION = "2.2"
 local LANGUAGE = "urdu"
 local MK_BOARD = "com.csrwithmk.mkboard"
 local ADDRESS = "com.csrwithmk.mkboard.voice"
