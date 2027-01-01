@@ -1,0 +1,40 @@
+{
+  "installer": {
+    "name": "MK Board Extensions Installer",
+    "version": "1.0",
+    "file": "MK-Board-Extensions-Installer.lua",
+    "check": "3732039409"
+  },
+  "extensions": [
+    {
+      "name": "Urdu MK Board Voice Typing",
+      "version": "2.1",
+      "file": "Urdu-MK-Board-Voice-Typing.lua",
+      "check": "4214437267"
+    },
+    {
+      "name": "English MK Board Voice Typing",
+      "version": "2.1",
+      "file": "English-MK-Board-Voice-Typing.lua",
+      "check": "233322471"
+    },
+    {
+      "name": "Hindi MK Board Voice Typing",
+      "version": "2.1",
+      "file": "Hindi-MK-Board-Voice-Typing.lua",
+      "check": "2798401067"
+    },
+    {
+      "name": "Roman Urdu MK Board Voice Typing",
+      "version": "2.1",
+      "file": "Roman-Urdu-MK-Board-Voice-Typing.lua",
+      "check": "729954860"
+    },
+    {
+      "name": "MK Board Voice Typing",
+      "version": "2.1",
+      "file": "MK-Board-Voice-Typing.lua",
+      "check": "3579131028"
+    }
+  ]
+}
