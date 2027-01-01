@@ -30,6 +30,8 @@ a{color:var(--link);text-underline-offset:3px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 48px;list-style:none;margin:0;padding:0}
 .cols p{color:var(--soft);margin:0}
 .mint{background:var(--mint)}
+.get{display:inline-flex;align-items:center;min-height:56px;padding:14px 28px;border-radius:28px;background:light-dark(#0b3d2e,#8fe0b9);color:light-dark(#fff,#04231a);font-weight:700;text-decoration:none}
+.get:hover{text-decoration:underline}
 .said{display:grid;gap:0;margin:0}
 .said div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding:18px 0;border-top:1px solid var(--line)}
 .said dt{color:var(--soft)}
